@@ -1,0 +1,8 @@
+1. cd door_management_files/door_configuration
+2. ls -l
+3. nano file1.conf
+4. Changed STATUS to OPEN
+5. Ctrl+O, Enter — save
+6. Ctrl+X — get out
+7. cd ../../
+8. nano quest5.txt
